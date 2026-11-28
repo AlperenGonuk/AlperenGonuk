@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "alperen-pc",
-  "updatedAt": "2026-11-27T20:00:55.402Z",
+  "updatedAt": "2026-11-28T20:00:42.822Z",
   "totals": {
-    "totalTokens": 5327608824,
-    "inputTokens": 59237915,
-    "outputTokens": 26899275,
-    "cacheCreationTokens": 118897014,
-    "cacheReadTokens": 5118690506,
-    "totalCost": 2409.0781850789695
+    "totalTokens": 5349604378,
+    "inputTokens": 59628320,
+    "outputTokens": 27117264,
+    "cacheCreationTokens": 119583283,
+    "cacheReadTokens": 5139358880,
+    "totalCost": 2422.9551818789696
   },
   "daily": [
     {
@@ -5275,6 +5275,67 @@
           "totalCost": 0
         }
       ]
+    },
+    {
+      "period": "2026-11-28",
+      "totalTokens": 21995554,
+      "inputTokens": 390405,
+      "outputTokens": 217989,
+      "cacheCreationTokens": 686269,
+      "cacheReadTokens": 20668374,
+      "totalCost": 13.876996799999999,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 9.570993399999997,
+          "totalTokens": 0,
+          "inputTokens": 316,
+          "outputTokens": 163866,
+          "cacheCreationTokens": 434466,
+          "cacheReadTokens": 16330017,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 2.0163057,
+          "totalTokens": 0,
+          "inputTokens": 287412,
+          "outputTokens": 21354,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2306698,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.2-astra",
+          "cost": 1.3919168,
+          "totalTokens": 0,
+          "inputTokens": 102621,
+          "outputTokens": 6627,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 764672,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.8914082000000001,
+          "totalTokens": 0,
+          "inputTokens": 48,
+          "outputTokens": 21332,
+          "cacheCreationTokens": 220967,
+          "cacheReadTokens": 1255747,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.0063727,
+          "totalTokens": 0,
+          "inputTokens": 8,
+          "outputTokens": 4810,
+          "cacheCreationTokens": 30836,
+          "cacheReadTokens": 11240,
+          "totalCost": 0
+        }
+      ]
     }
   ],
   "toolDaily": {
@@ -5314,7 +5375,8 @@
       "2026-11-20": 4.914894800000001,
       "2026-11-21": 0.9809712,
       "2026-11-22": 6.854471599999999,
-      "2026-11-25": 0.16837760000000002
+      "2026-11-25": 0.16837760000000002,
+      "2026-11-28": 1.3919168
     },
     "Gemini": {},
     "Copilot": {}
