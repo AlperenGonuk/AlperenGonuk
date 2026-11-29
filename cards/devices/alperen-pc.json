@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "alperen-pc",
-  "updatedAt": "2026-11-28T20:00:42.822Z",
+  "updatedAt": "2026-11-29T20:01:03.061Z",
   "totals": {
-    "totalTokens": 5349604378,
-    "inputTokens": 59628320,
-    "outputTokens": 27117264,
-    "cacheCreationTokens": 119583283,
-    "cacheReadTokens": 5139358880,
-    "totalCost": 2422.9551818789696
+    "totalTokens": 5352003400,
+    "inputTokens": 59628390,
+    "outputTokens": 27129643,
+    "cacheCreationTokens": 119729647,
+    "cacheReadTokens": 5141599089,
+    "totalCost": 2424.8219956789694
   },
   "daily": [
     {
@@ -5333,6 +5333,27 @@
           "outputTokens": 4810,
           "cacheCreationTokens": 30836,
           "cacheReadTokens": 11240,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-11-29",
+      "totalTokens": 2399022,
+      "inputTokens": 70,
+      "outputTokens": 12379,
+      "cacheCreationTokens": 146364,
+      "cacheReadTokens": 2240209,
+      "totalCost": 1.8668138,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 1.8668138,
+          "totalTokens": 0,
+          "inputTokens": 70,
+          "outputTokens": 12379,
+          "cacheCreationTokens": 146364,
+          "cacheReadTokens": 2240209,
           "totalCost": 0
         }
       ]
