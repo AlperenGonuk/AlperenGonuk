@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "alperen-pc",
-  "updatedAt": "2026-12-02T20:00:52.329Z",
+  "updatedAt": "2026-12-03T20:00:53.286Z",
   "totals": {
-    "totalTokens": 5459598564,
-    "inputTokens": 60695217,
-    "outputTokens": 27826182,
-    "cacheCreationTokens": 122614165,
-    "cacheReadTokens": 5244516164,
-    "totalCost": 2480.01046507397
+    "totalTokens": 5492881748,
+    "inputTokens": 61314486,
+    "outputTokens": 28001881,
+    "cacheCreationTokens": 123279620,
+    "cacheReadTokens": 5276302061,
+    "totalCost": 2498.63104557677
   },
   "daily": [
     {
@@ -4206,12 +4206,12 @@
     },
     {
       "period": "2026-11-06",
-      "totalTokens": 230650178,
-      "inputTokens": 672536,
-      "outputTokens": 1191483,
-      "cacheCreationTokens": 7108382,
-      "cacheReadTokens": 221501050,
-      "totalCost": 97.4787525222001,
+      "totalTokens": 232238092,
+      "inputTokens": 672552,
+      "outputTokens": 1193882,
+      "cacheCreationTokens": 7427732,
+      "cacheReadTokens": 222767199,
+      "totalCost": 98.4056297250001,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4225,12 +4225,12 @@
         },
         {
           "modelName": "claude-sonnet-5-5",
-          "cost": 10.9864018,
+          "cost": 11.9354137,
           "totalTokens": 0,
-          "inputTokens": 626,
-          "outputTokens": 206755,
-          "cacheCreationTokens": 2693119,
-          "cacheReadTokens": 21848023,
+          "inputTokens": 642,
+          "outputTokens": 209154,
+          "cacheCreationTokens": 3012469,
+          "cacheReadTokens": 23114172,
           "totalCost": 0
         },
         {
@@ -5520,6 +5520,57 @@
           "totalCost": 0
         }
       ]
+    },
+    {
+      "period": "2026-12-03",
+      "totalTokens": 31695270,
+      "inputTokens": 619253,
+      "outputTokens": 173300,
+      "cacheCreationTokens": 346105,
+      "cacheReadTokens": 30519748,
+      "totalCost": 17.6937033,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 8.023295800000001,
+          "totalTokens": 0,
+          "inputTokens": 277,
+          "outputTokens": 86905,
+          "cacheCreationTokens": 232301,
+          "cacheReadTokens": 22128399,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.2-astra",
+          "cost": 7.145918399999999,
+          "totalTokens": 0,
+          "inputTokens": 269516,
+          "outputTokens": 53331,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 7141376,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 2.1503454,
+          "totalTokens": 0,
+          "inputTokens": 349436,
+          "outputTokens": 28541,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 806416,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.3741437,
+          "totalTokens": 0,
+          "inputTokens": 24,
+          "outputTokens": 4523,
+          "cacheCreationTokens": 113804,
+          "cacheReadTokens": 443557,
+          "totalCost": 0
+        }
+      ]
     }
   ],
   "toolDaily": {
@@ -5562,7 +5613,8 @@
       "2026-11-25": 0.16837760000000002,
       "2026-11-28": 1.3919168,
       "2026-11-30": 1.0102628,
-      "2026-12-02": 11.1784944
+      "2026-12-02": 11.1784944,
+      "2026-12-03": 7.145918399999999
     },
     "Gemini": {},
     "Copilot": {}
