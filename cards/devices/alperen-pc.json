@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "alperen-pc",
-  "updatedAt": "2026-12-04T20:00:47.890Z",
+  "updatedAt": "2026-12-05T20:00:48.737Z",
   "totals": {
-    "totalTokens": 5505565103,
-    "inputTokens": 61314774,
-    "outputTokens": 28054197,
-    "cacheCreationTokens": 123964581,
-    "cacheReadTokens": 5288247851,
-    "totalCost": 2505.22864537677
+    "totalTokens": 5519898889,
+    "inputTokens": 61330195,
+    "outputTokens": 28093461,
+    "cacheCreationTokens": 124161320,
+    "cacheReadTokens": 5302330213,
+    "totalCost": 2510.42215617677
   },
   "daily": [
     {
@@ -5602,6 +5602,37 @@
           "totalCost": 0
         }
       ]
+    },
+    {
+      "period": "2026-12-05",
+      "totalTokens": 14333786,
+      "inputTokens": 15421,
+      "outputTokens": 39264,
+      "cacheCreationTokens": 196739,
+      "cacheReadTokens": 14082362,
+      "totalCost": 5.193510800000002,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 5.149673200000002,
+          "totalTokens": 0,
+          "inputTokens": 266,
+          "outputTokens": 38861,
+          "cacheCreationTokens": 196739,
+          "cacheReadTokens": 13987386,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gpt-6.2-sol",
+          "cost": 0.0438376,
+          "totalTokens": 0,
+          "inputTokens": 15155,
+          "outputTokens": 403,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 94976,
+          "totalCost": 0
+        }
+      ]
     }
   ],
   "toolDaily": {
@@ -5645,7 +5676,8 @@
       "2026-11-28": 1.3919168,
       "2026-11-30": 1.0102628,
       "2026-12-02": 11.1784944,
-      "2026-12-03": 7.145918399999999
+      "2026-12-03": 7.145918399999999,
+      "2026-12-05": 0.0438376
     },
     "Gemini": {},
     "Copilot": {}
