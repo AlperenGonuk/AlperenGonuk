@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "alperen-pc",
-  "updatedAt": "2026-12-06T20:00:49.898Z",
+  "updatedAt": "2026-12-07T20:00:55.867Z",
   "totals": {
-    "totalTokens": 5525972070,
-    "inputTokens": 61330307,
-    "outputTokens": 28134361,
-    "cacheCreationTokens": 124288888,
-    "cacheReadTokens": 5308234814,
-    "totalCost": 2513.44206837677
+    "totalTokens": 5553043317,
+    "inputTokens": 61330833,
+    "outputTokens": 28417260,
+    "cacheCreationTokens": 126298242,
+    "cacheReadTokens": 5333013282,
+    "totalCost": 2528.08260556677
   },
   "daily": [
     {
@@ -5651,6 +5651,47 @@
           "outputTokens": 40900,
           "cacheCreationTokens": 127568,
           "cacheReadTokens": 5904601,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-07",
+      "totalTokens": 27071247,
+      "inputTokens": 526,
+      "outputTokens": 282899,
+      "cacheCreationTokens": 2009354,
+      "cacheReadTokens": 24778468,
+      "totalCost": 14.640537190000007,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 13.776029400000004,
+          "totalTokens": 0,
+          "inputTokens": 448,
+          "outputTokens": 128173,
+          "cacheCreationTokens": 906059,
+          "cacheReadTokens": 22910137,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.75774849,
+          "totalTokens": 0,
+          "inputTokens": 72,
+          "outputTokens": 153438,
+          "cacheCreationTokens": 1067148,
+          "cacheReadTokens": 1833333,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.1067593,
+          "totalTokens": 0,
+          "inputTokens": 6,
+          "outputTokens": 1288,
+          "cacheCreationTokens": 36147,
+          "cacheReadTokens": 34998,
           "totalCost": 0
         }
       ]
