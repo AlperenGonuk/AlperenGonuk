@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "alperen-pc",
-  "updatedAt": "2026-12-07T20:00:55.867Z",
+  "updatedAt": "2026-12-08T20:00:48.758Z",
   "totals": {
-    "totalTokens": 5553043317,
-    "inputTokens": 61330833,
-    "outputTokens": 28417260,
-    "cacheCreationTokens": 126298242,
-    "cacheReadTokens": 5333013282,
-    "totalCost": 2528.08260556677
+    "totalTokens": 5558674313,
+    "inputTokens": 61403426,
+    "outputTokens": 28463940,
+    "cacheCreationTokens": 127099176,
+    "cacheReadTokens": 5337716441,
+    "totalCost": 2533.1348388817696
   },
   "daily": [
     {
@@ -4206,12 +4206,12 @@
     },
     {
       "period": "2026-11-06",
-      "totalTokens": 232881691,
-      "inputTokens": 672558,
-      "outputTokens": 1194877,
-      "cacheCreationTokens": 7749881,
-      "cacheReadTokens": 223087648,
-      "totalCost": 99.2530091250001,
+      "totalTokens": 233534603,
+      "inputTokens": 672564,
+      "outputTokens": 1195870,
+      "cacheCreationTokens": 8076230,
+      "cacheReadTokens": 223413212,
+      "totalCost": 100.1113800250001,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4225,12 +4225,12 @@
         },
         {
           "modelName": "claude-sonnet-5-5",
-          "cost": 12.7827931,
+          "cost": 13.641164,
           "totalTokens": 0,
-          "inputTokens": 648,
-          "outputTokens": 210149,
-          "cacheCreationTokens": 3334618,
-          "cacheReadTokens": 23434621,
+          "inputTokens": 654,
+          "outputTokens": 211142,
+          "cacheCreationTokens": 3660967,
+          "cacheReadTokens": 23760185,
           "totalCost": 0
         },
         {
@@ -5692,6 +5692,57 @@
           "outputTokens": 1288,
           "cacheCreationTokens": 36147,
           "cacheReadTokens": 34998,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-08",
+      "totalTokens": 4978084,
+      "inputTokens": 72587,
+      "outputTokens": 45687,
+      "cacheCreationTokens": 474585,
+      "cacheReadTokens": 4377595,
+      "totalCost": 4.193862415,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 3.3457123999999996,
+          "totalTokens": 0,
+          "inputTokens": 102,
+          "outputTokens": 25184,
+          "cacheCreationTokens": 263702,
+          "cacheReadTokens": 3660042,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 0.4790202,
+          "totalTokens": 0,
+          "inputTokens": 72459,
+          "outputTokens": 6765,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 304788,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.3334254,
+          "totalTokens": 0,
+          "inputTokens": 18,
+          "outputTokens": 3318,
+          "cacheCreationTokens": 110030,
+          "cacheReadTokens": 251344,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.035704415,
+          "totalTokens": 0,
+          "inputTokens": 8,
+          "outputTokens": 10420,
+          "cacheCreationTokens": 100853,
+          "cacheReadTokens": 161421,
           "totalCost": 0
         }
       ]
