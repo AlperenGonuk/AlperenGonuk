@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "alperen-pc",
-  "updatedAt": "2026-12-16T20:00:55.579Z",
+  "updatedAt": "2026-12-17T20:00:59.300Z",
   "totals": {
-    "totalTokens": 6251065682,
-    "inputTokens": 72350470,
-    "outputTokens": 31411721,
-    "cacheCreationTokens": 143142330,
-    "cacheReadTokens": 5999620693,
-    "totalCost": 2829.3687739517695
+    "totalTokens": 6309822771,
+    "inputTokens": 73480842,
+    "outputTokens": 31661886,
+    "cacheCreationTokens": 144637885,
+    "cacheReadTokens": 6055439039,
+    "totalCost": 2844.5040176517696
   },
   "daily": [
     {
@@ -6251,6 +6251,67 @@
           "outputTokens": 79558,
           "cacheCreationTokens": 0,
           "cacheReadTokens": 18627210,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-17",
+      "totalTokens": 58757089,
+      "inputTokens": 1130372,
+      "outputTokens": 250165,
+      "cacheCreationTokens": 1495555,
+      "cacheReadTokens": 55818346,
+      "totalCost": 15.135243700000004,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 7.6903465,
+          "totalTokens": 0,
+          "inputTokens": 582,
+          "outputTokens": 135645,
+          "cacheCreationTokens": 1264569,
+          "cacheReadTokens": 31713100,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 4.3635509999999975,
+          "totalTokens": 0,
+          "inputTokens": 170,
+          "outputTokens": 38915,
+          "cacheCreationTokens": 230986,
+          "cacheReadTokens": 8683415,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 3.0813461999999996,
+          "totalTokens": 0,
+          "inputTokens": 311957,
+          "outputTokens": 28280,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 9046768,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon-d",
+          "cost": 0,
+          "totalTokens": 0,
+          "inputTokens": 493000,
+          "outputTokens": 28960,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 3673312,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-hydrogen-tiered-high",
+          "cost": 0,
+          "totalTokens": 0,
+          "inputTokens": 324663,
+          "outputTokens": 18365,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2701751,
           "totalCost": 0
         }
       ]
