@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "alperen-pc",
-  "updatedAt": "2026-12-26T20:00:58.071Z",
+  "updatedAt": "2026-12-27T20:01:00.190Z",
   "totals": {
-    "totalTokens": 7268714398,
-    "inputTokens": 77556128,
-    "outputTokens": 38976615,
+    "totalTokens": 7270622936,
+    "inputTokens": 77901922,
+    "outputTokens": 38985945,
     "cacheCreationTokens": 188942030,
-    "cacheReadTokens": 6958370625,
-    "totalCost": 3394.37629618677
+    "cacheReadTokens": 6959904642,
+    "totalCost": 3396.0746857367703
   },
   "daily": [
     {
@@ -6736,12 +6736,12 @@
     },
     {
       "period": "2026-12-26",
-      "totalTokens": 103381638,
-      "inputTokens": 824,
-      "outputTokens": 692968,
+      "totalTokens": 103723006,
+      "inputTokens": 84536,
+      "outputTokens": 695245,
       "cacheCreationTokens": 6209108,
-      "cacheReadTokens": 96478738,
-      "totalCost": 65.38964814500001,
+      "cacheReadTokens": 96727831,
+      "totalCost": 65.80659309500001,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-6",
@@ -6761,6 +6761,37 @@
           "outputTokens": 15737,
           "cacheCreationTokens": 82421,
           "cacheReadTokens": 5642,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 0.41694495000000004,
+          "totalTokens": 0,
+          "inputTokens": 83712,
+          "outputTokens": 2277,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 249093,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2026-12-27",
+      "totalTokens": 1567170,
+      "inputTokens": 262082,
+      "outputTokens": 7053,
+      "cacheCreationTokens": 0,
+      "cacheReadTokens": 1284924,
+      "totalCost": 1.2814446,
+      "modelBreakdowns": [
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 1.2814446,
+          "totalTokens": 0,
+          "inputTokens": 262082,
+          "outputTokens": 7053,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 1284924,
           "totalCost": 0
         }
       ]
