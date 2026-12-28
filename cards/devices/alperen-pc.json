@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "alperen-pc",
-  "updatedAt": "2026-12-27T20:01:00.190Z",
+  "updatedAt": "2026-12-28T20:00:51.961Z",
   "totals": {
-    "totalTokens": 7270622936,
-    "inputTokens": 77901922,
-    "outputTokens": 38985945,
-    "cacheCreationTokens": 188942030,
-    "cacheReadTokens": 6959904642,
-    "totalCost": 3396.0746857367703
+    "totalTokens": 7346296075,
+    "inputTokens": 78214356,
+    "outputTokens": 39431581,
+    "cacheCreationTokens": 192448652,
+    "cacheReadTokens": 7031259562,
+    "totalCost": 3427.66991714177
   },
   "daily": [
     {
@@ -1640,7 +1640,7 @@
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 0.047652,
+          "cost": 0.04765200000000001,
           "totalTokens": 0,
           "inputTokens": 84904,
           "outputTokens": 5442,
@@ -1812,7 +1812,7 @@
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 0.02420644,
+          "cost": 0.024206440000000003,
           "totalTokens": 0,
           "inputTokens": 40241,
           "outputTokens": 5606,
@@ -1924,7 +1924,7 @@
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 0.009513359999999998,
+          "cost": 0.00951336,
           "totalTokens": 0,
           "inputTokens": 29402,
           "outputTokens": 2012,
@@ -2067,7 +2067,7 @@
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 0.06601119999999999,
+          "cost": 0.0660112,
           "totalTokens": 0,
           "inputTokens": 96090,
           "outputTokens": 8637,
@@ -2573,7 +2573,7 @@
       "outputTokens": 36908,
       "cacheCreationTokens": 213192,
       "cacheReadTokens": 5915265,
-      "totalCost": 3.2412422800000003,
+      "totalCost": 3.2412422800000007,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -2597,7 +2597,7 @@
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 0.06637507999999999,
+          "cost": 0.06637508,
           "totalTokens": 0,
           "inputTokens": 136655,
           "outputTokens": 9309,
@@ -2665,7 +2665,7 @@
       "outputTokens": 95852,
       "cacheCreationTokens": 597129,
       "cacheReadTokens": 20939042,
-      "totalCost": 9.650309659999994,
+      "totalCost": 9.691098959999994,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -2679,7 +2679,7 @@
         },
         {
           "modelName": "claude-sonnet-5-5",
-          "cost": 0.6874153,
+          "cost": 0.7282046000000001,
           "totalTokens": 0,
           "inputTokens": 30,
           "outputTokens": 20873,
@@ -2767,7 +2767,7 @@
       "outputTokens": 237938,
       "cacheCreationTokens": 2134551,
       "cacheReadTokens": 50610167,
-      "totalCost": 29.899115400000007,
+      "totalCost": 29.940932200000006,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -2781,7 +2781,7 @@
         },
         {
           "modelName": "claude-sonnet-5-5",
-          "cost": 0.5774268,
+          "cost": 0.6192435999999999,
           "totalTokens": 0,
           "inputTokens": 36,
           "outputTokens": 17549,
@@ -2842,7 +2842,7 @@
         },
         {
           "modelName": "gpt-5.6-luna",
-          "cost": 0.03642139999999999,
+          "cost": 0.0364214,
           "totalTokens": 0,
           "inputTokens": 77175,
           "outputTokens": 4198,
@@ -2931,7 +2931,7 @@
       "outputTokens": 46554,
       "cacheCreationTokens": 226083,
       "cacheReadTokens": 5275012,
-      "totalCost": 3.0272469000000006,
+      "totalCost": 3.0706614,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -2945,7 +2945,7 @@
         },
         {
           "modelName": "claude-sonnet-5-5",
-          "cost": 0.6898405000000001,
+          "cost": 0.7332549999999999,
           "totalTokens": 0,
           "inputTokens": 32,
           "outputTokens": 16545,
@@ -6795,6 +6795,67 @@
           "totalCost": 0
         }
       ]
+    },
+    {
+      "period": "2026-12-28",
+      "totalTokens": 75673139,
+      "inputTokens": 312434,
+      "outputTokens": 445636,
+      "cacheCreationTokens": 3506622,
+      "cacheReadTokens": 71354920,
+      "totalCost": 31.46921080499999,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 16.783514,
+          "totalTokens": 0,
+          "inputTokens": 404,
+          "outputTokens": 195587,
+          "cacheCreationTokens": 1134868,
+          "cacheReadTokens": 23649165,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-6",
+          "cost": 10.1065289,
+          "totalTokens": 0,
+          "inputTokens": 576,
+          "outputTokens": 148509,
+          "cacheCreationTokens": 1768541,
+          "cacheReadTokens": 41989344,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-opus-5-5",
+          "cost": 2.3639324000000004,
+          "totalTokens": 0,
+          "inputTokens": 56,
+          "outputTokens": 30300,
+          "cacheCreationTokens": 210518,
+          "cacheReadTokens": 3525592,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 2.1262036500000008,
+          "totalTokens": 0,
+          "inputTokens": 311354,
+          "outputTokens": 16723,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 922611,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.08903185500000001,
+          "totalTokens": 0,
+          "inputTokens": 44,
+          "outputTokens": 54517,
+          "cacheCreationTokens": 392695,
+          "cacheReadTokens": 1268208,
+          "totalCost": 0
+        }
+      ]
     }
   ],
   "toolDaily": {
@@ -6817,7 +6878,7 @@
       "2026-09-23": 2.31075524,
       "2026-09-25": 0.21252416,
       "2026-09-26": 12.988851559999999,
-      "2026-09-27": 0.25752068,
+      "2026-09-27": 0.25752068000000006,
       "2026-09-28": 10.360007199999998,
       "2026-09-29": 0.057566160000000005,
       "2026-09-30": 5.8040066,
