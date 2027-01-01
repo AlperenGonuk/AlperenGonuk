@@ -1,14 +1,14 @@
 {
   "version": 2,
   "device": "alperen-pc",
-  "updatedAt": "2026-12-31T20:00:54.463Z",
+  "updatedAt": "2027-01-01T20:00:57.573Z",
   "totals": {
-    "totalTokens": 7758783869,
-    "inputTokens": 92742202,
-    "outputTokens": 41885005,
-    "cacheCreationTokens": 201261987,
-    "cacheReadTokens": 7416774887,
-    "totalCost": 3633.9819529117694
+    "totalTokens": 7835876035,
+    "inputTokens": 93375859,
+    "outputTokens": 42554579,
+    "cacheCreationTokens": 204544920,
+    "cacheReadTokens": 7489256922,
+    "totalCost": 3688.79838469277
   },
   "daily": [
     {
@@ -472,11 +472,11 @@
       "outputTokens": 4024,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 364944,
-      "totalCost": 0.15064505000000003,
+      "totalCost": 0.3012326,
       "modelBreakdowns": [
         {
           "modelName": "gemini-3.6-flash-medium",
-          "cost": 0.15058755000000001,
+          "cost": 0.30117510000000003,
           "totalTokens": 0,
           "inputTokens": 111864,
           "outputTokens": 4017,
@@ -513,11 +513,11 @@
       "outputTokens": 19359,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 733755,
-      "totalCost": 0.6329853749999999,
+      "totalCost": 1.26522225,
       "modelBreakdowns": [
         {
           "modelName": "gemini-3.6-flash-high",
-          "cost": 0.632236875,
+          "cost": 1.26447375,
           "totalTokens": 0,
           "inputTokens": 516002,
           "outputTokens": 19271,
@@ -554,11 +554,11 @@
       "outputTokens": 6133,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 271832,
-      "totalCost": 0.2369274,
+      "totalCost": 0.4737978,
       "modelBreakdowns": [
         {
           "modelName": "gemini-3.6-flash-high",
-          "cost": 0.133274325,
+          "cost": 0.26654865,
           "totalTokens": 0,
           "inputTokens": 119151,
           "outputTokens": 2981,
@@ -568,7 +568,7 @@
         },
         {
           "modelName": "gemini-3.7-flash-high",
-          "cost": 0.10359607500000001,
+          "cost": 0.20719215000000002,
           "totalTokens": 0,
           "inputTokens": 101048,
           "outputTokens": 3145,
@@ -605,11 +605,11 @@
       "outputTokens": 5932,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 290206,
-      "totalCost": 0.2680462,
+      "totalCost": 0.5359084,
       "modelBreakdowns": [
         {
           "modelName": "gemini-3.7-flash-high",
-          "cost": 0.2678622,
+          "cost": 0.5357244,
           "totalTokens": 0,
           "inputTokens": 264324,
           "outputTokens": 5902,
@@ -646,11 +646,11 @@
       "outputTokens": 34163,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 7896644,
-      "totalCost": 2.00214855,
+      "totalCost": 4.004258849999999,
       "modelBreakdowns": [
         {
           "modelName": "gemini-3.7-flash-high",
-          "cost": 2.0021103,
+          "cost": 4.0042206,
           "totalTokens": 0,
           "inputTokens": 1483111,
           "outputTokens": 34155,
@@ -687,11 +687,11 @@
       "outputTokens": 2620,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 989475,
-      "totalCost": 0.8385108750000001,
+      "totalCost": 1.6770217500000002,
       "modelBreakdowns": [
         {
           "modelName": "gemini-3.7-flash-high",
-          "cost": 0.8385108750000001,
+          "cost": 1.6770217500000002,
           "totalTokens": 0,
           "inputTokens": 987007,
           "outputTokens": 2620,
@@ -708,11 +708,11 @@
       "outputTokens": 1391,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 65410,
-      "totalCost": 0.10955475,
+      "totalCost": 0.21789750000000002,
       "modelBreakdowns": [
         {
           "modelName": "gemini-3.7-flash-high",
-          "cost": 0.10834274999999999,
+          "cost": 0.21668549999999998,
           "totalTokens": 0,
           "inputTokens": 119111,
           "outputTokens": 1384,
@@ -739,11 +739,11 @@
       "outputTokens": 14220,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 706068,
-      "totalCost": 0.43788885,
+      "totalCost": 0.8728047000000001,
       "modelBreakdowns": [
         {
           "modelName": "gemini-3.7-flash-high",
-          "cost": 0.43640235000000005,
+          "cost": 0.8728047000000001,
           "totalTokens": 0,
           "inputTokens": 359908,
           "outputTokens": 14214,
@@ -784,7 +784,7 @@
         },
         {
           "modelName": "gemini-3.7-flash-high",
-          "cost": 0.011689500000000002,
+          "cost": 0.023379000000000004,
           "totalTokens": 0,
           "inputTokens": 13841,
           "outputTokens": 75,
@@ -835,7 +835,7 @@
         },
         {
           "modelName": "gemini-3.7-flash-high",
-          "cost": 0.0128355,
+          "cost": 0.025671,
           "totalTokens": 0,
           "inputTokens": 14334,
           "outputTokens": 180,
@@ -852,11 +852,11 @@
       "outputTokens": 201,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 0,
-      "totalCost": 0.025847250000000002,
+      "totalCost": 0.0505815,
       "modelBreakdowns": [
         {
           "modelName": "gemini-3.7-flash-high",
-          "cost": 0.02473425,
+          "cost": 0.0494685,
           "totalTokens": 0,
           "inputTokens": 28874,
           "outputTokens": 197,
@@ -1174,7 +1174,7 @@
         },
         {
           "modelName": "gemini-3.7-flash-medium",
-          "cost": 0.036991500000000004,
+          "cost": 0.07398300000000001,
           "totalTokens": 0,
           "inputTokens": 44312,
           "outputTokens": 425,
@@ -1184,7 +1184,7 @@
         },
         {
           "modelName": "gemini-3.7-flash-high",
-          "cost": 0.0277605,
+          "cost": 0.055521,
           "totalTokens": 0,
           "inputTokens": 29104,
           "outputTokens": 693,
@@ -1215,7 +1215,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 0.71777985,
+          "cost": 1.4355597,
           "totalTokens": 0,
           "inputTokens": 553728,
           "outputTokens": 13985,
@@ -1245,7 +1245,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.122304675,
+          "cost": 0.24460935,
           "totalTokens": 0,
           "inputTokens": 123124,
           "outputTokens": 2851,
@@ -1317,7 +1317,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 3.3015969749999994,
+          "cost": 6.603193949999999,
           "totalTokens": 0,
           "inputTokens": 1526429,
           "outputTokens": 108754,
@@ -1357,7 +1357,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.48884654999999994,
+          "cost": 0.9776930999999999,
           "totalTokens": 0,
           "inputTokens": 448511,
           "outputTokens": 9789,
@@ -1367,7 +1367,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-low",
-          "cost": 0.162617625,
+          "cost": 0.32523525,
           "totalTokens": 0,
           "inputTokens": 196717,
           "outputTokens": 2233,
@@ -1448,7 +1448,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.099470325,
+          "cost": 0.19894065,
           "totalTokens": 0,
           "inputTokens": 109461,
           "outputTokens": 1318,
@@ -1468,7 +1468,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-low",
-          "cost": 0.0243045,
+          "cost": 0.048609,
           "totalTokens": 0,
           "inputTokens": 29761,
           "outputTokens": 529,
@@ -1549,7 +1549,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 0.19695870000000001,
+          "cost": 0.39391740000000003,
           "totalTokens": 0,
           "inputTokens": 135049,
           "outputTokens": 7777,
@@ -1559,7 +1559,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.09759045000000001,
+          "cost": 0.19518090000000002,
           "totalTokens": 0,
           "inputTokens": 97134,
           "outputTokens": 2858,
@@ -1630,7 +1630,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.5809094999999999,
+          "cost": 1.1618189999999997,
           "totalTokens": 0,
           "inputTokens": 334735,
           "outputTokens": 13634,
@@ -1792,7 +1792,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.2553414,
+          "cost": 0.5106828,
           "totalTokens": 0,
           "inputTokens": 95206,
           "outputTokens": 741,
@@ -2393,7 +2393,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 1.9364199749999997,
+          "cost": 3.8728399499999995,
           "totalTokens": 0,
           "inputTokens": 990384,
           "outputTokens": 15234,
@@ -2443,7 +2443,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.01062975,
+          "cost": 0.0212595,
           "totalTokens": 0,
           "inputTokens": 13978,
           "outputTokens": 1,
@@ -3075,7 +3075,7 @@
       "outputTokens": 57013,
       "cacheCreationTokens": 277132,
       "cacheReadTokens": 9300225,
-      "totalCost": 5.18321134,
+      "totalCost": 5.259051339999999,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -3089,7 +3089,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 0.07584,
+          "cost": 0.15168,
           "totalTokens": 0,
           "inputTokens": 81645,
           "outputTokens": 1732,
@@ -3746,7 +3746,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.9249637500000001,
+          "cost": 1.8499275000000002,
           "totalTokens": 0,
           "inputTokens": 796000,
           "outputTokens": 8103,
@@ -3766,7 +3766,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 0.048903749999999996,
+          "cost": 0.09780749999999999,
           "totalTokens": 0,
           "inputTokens": 47240,
           "outputTokens": 1127,
@@ -3813,7 +3813,7 @@
       "outputTokens": 955562,
       "cacheCreationTokens": 3271196,
       "cacheReadTokens": 169502919,
-      "totalCost": 62.87692454000004,
+      "totalCost": 63.673201790000036,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -3847,7 +3847,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.49198425000000007,
+          "cost": 0.9839685000000001,
           "totalTokens": 0,
           "inputTokens": 423144,
           "outputTokens": 4335,
@@ -3857,7 +3857,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 0.37122000000000005,
+          "cost": 0.7424400000000001,
           "totalTokens": 0,
           "inputTokens": 277940,
           "outputTokens": 11308,
@@ -3904,11 +3904,11 @@
       "outputTokens": 1904,
       "cacheCreationTokens": 0,
       "cacheReadTokens": 16221,
-      "totalCost": 0.079719825,
+      "totalCost": 0.15943965,
       "modelBreakdowns": [
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 0.079719825,
+          "cost": 0.15943965,
           "totalTokens": 0,
           "inputTokens": 76901,
           "outputTokens": 1904,
@@ -4093,7 +4093,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 0.1276215,
+          "cost": 0.255243,
           "totalTokens": 0,
           "inputTokens": 91447,
           "outputTokens": 4185,
@@ -4160,7 +4160,7 @@
       "outputTokens": 1062683,
       "cacheCreationTokens": 4917981,
       "cacheReadTokens": 153297740,
-      "totalCost": 60.135997225,
+      "totalCost": 61.292880170000004,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4184,7 +4184,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 1.401401775,
+          "cost": 2.80280355,
           "totalTokens": 0,
           "inputTokens": 626770,
           "outputTokens": 32956,
@@ -4221,7 +4221,7 @@
       "outputTokens": 1195870,
       "cacheCreationTokens": 8076230,
       "cacheReadTokens": 223413212,
-      "totalCost": 100.1113800250001,
+      "totalCost": 101.1023970250001,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4245,7 +4245,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 0.9910169999999999,
+          "cost": 1.9820339999999999,
           "totalTokens": 0,
           "inputTokens": 513606,
           "outputTokens": 15794,
@@ -4732,7 +4732,7 @@
       "outputTokens": 831365,
       "cacheCreationTokens": 4080270,
       "cacheReadTokens": 155159410,
-      "totalCost": 78.64055632499988,
+      "totalCost": 79.23038084999988,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4776,7 +4776,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 0.589824525,
+          "cost": 1.17964905,
           "totalTokens": 0,
           "inputTokens": 279506,
           "outputTokens": 25004,
@@ -4793,7 +4793,7 @@
       "outputTokens": 633855,
       "cacheCreationTokens": 2744346,
       "cacheReadTokens": 104241490,
-      "totalCost": 49.52118483980003,
+      "totalCost": 50.64348070000003,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4827,7 +4827,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 1.1746985999999997,
+          "cost": 2.3493971999999994,
           "totalTokens": 0,
           "inputTokens": 472300,
           "outputTokens": 16862,
@@ -4847,7 +4847,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-medium",
-          "cost": 0.007710750000000001,
+          "cost": 0.015421500000000001,
           "totalTokens": 0,
           "inputTokens": 10136,
           "outputTokens": 1,
@@ -4874,7 +4874,7 @@
       "outputTokens": 1223016,
       "cacheCreationTokens": 1470732,
       "cacheReadTokens": 229100352,
-      "totalCost": 62.7641911342,
+      "totalCost": 63.657449699999994,
       "modelBreakdowns": [
         {
           "modelName": "claude-opus-5-5",
@@ -4898,7 +4898,7 @@
         },
         {
           "modelName": "gemini-3.8-flash-high",
-          "cost": 1.2346443000000005,
+          "cost": 2.469288600000001,
           "totalTokens": 0,
           "inputTokens": 495320,
           "outputTokens": 10213,
@@ -7056,6 +7056,67 @@
           "outputTokens": 5333,
           "cacheCreationTokens": 0,
           "cacheReadTokens": 103224,
+          "totalCost": 0
+        }
+      ]
+    },
+    {
+      "period": "2027-01-01",
+      "totalTokens": 77092166,
+      "inputTokens": 633657,
+      "outputTokens": 669574,
+      "cacheCreationTokens": 3282933,
+      "cacheReadTokens": 72482035,
+      "totalCost": 44.41514476000002,
+      "modelBreakdowns": [
+        {
+          "modelName": "claude-opus-5-6",
+          "cost": 36.10634859999998,
+          "totalTokens": 0,
+          "inputTokens": 764,
+          "outputTokens": 473617,
+          "cacheCreationTokens": 2201503,
+          "cacheReadTokens": 56484878,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-6",
+          "cost": 5.029959899999997,
+          "totalTokens": 0,
+          "inputTokens": 246,
+          "outputTokens": 153521,
+          "cacheCreationTokens": 878395,
+          "cacheReadTokens": 12982704,
+          "totalCost": 0
+        },
+        {
+          "modelName": "gemini-4-neon",
+          "cost": 3.0743272500000005,
+          "totalTokens": 0,
+          "inputTokens": 632625,
+          "outputTokens": 25138,
+          "cacheCreationTokens": 0,
+          "cacheReadTokens": 2932515,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-sonnet-5-5",
+          "cost": 0.1086119,
+          "totalTokens": 0,
+          "inputTokens": 6,
+          "outputTokens": 1412,
+          "cacheCreationTokens": 36385,
+          "cacheReadTokens": 35174,
+          "totalCost": 0
+        },
+        {
+          "modelName": "claude-haiku-5-5",
+          "cost": 0.09589711000000001,
+          "totalTokens": 0,
+          "inputTokens": 16,
+          "outputTokens": 15886,
+          "cacheCreationTokens": 166650,
+          "cacheReadTokens": 46764,
           "totalCost": 0
         }
       ]
